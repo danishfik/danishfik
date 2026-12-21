@@ -5,12 +5,12 @@
   <img src="https://codestats-readme.avior.me/api/top-langs/?username=danishfik&layout=compact&langs_count=10&theme=dracula" />
 </p>
 
-> 🏆 Level **33** · Total XP: **1,771,441** · Updated: **Sun, 20 Dec 2026 20:56:06 GMT**
+> 🏆 Level **33** · Total XP: **1,771,485** · Updated: **Mon, 21 Dec 2026 03:16:07 GMT**
 
 | Rank | Language | Level | Progress | XP |
 |------|----------|-------|----------|----|
-| 🥇 | `Vue` | Lvl **24** | `████████████` | 974,180 XP |
-| 🥈 | `TypeScript` | Lvl **11** | `███░░░░░░░░░` | 220,068 XP |
+| 🥇 | `Vue` | Lvl **24** | `████████████` | 974,181 XP |
+| 🥈 | `TypeScript` | Lvl **11** | `███░░░░░░░░░` | 220,079 XP |
 | 🥉 | `JavaScript` | Lvl **11** | `███░░░░░░░░░` | 219,089 XP |
 | **#4** | `Python` | Lvl **7** | `█░░░░░░░░░░░` | 98,391 XP |
 | **#5** | `PHP` | Lvl **6** | `█░░░░░░░░░░░` | 74,859 XP |
